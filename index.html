@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Siswa Baru SDN Inpres Nggeru 2026</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <i class="fas fa-school"></i>
+            <h2>SDN Inpres Nggeru</h2>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-brand">
+                <i class="fas fa-graduation-cap"></i>
+                <span>SDN Inpres Nggeru</span>
+            </div>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+        <div class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">Pendaftaran Siswa Baru<br><span>Kelas 1 SD Tahun 2026</span></h1>
+                <p class="hero-subtitle">Daftar sekarang dan wujudkan masa depan cerah anak Anda!</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <i class="fas fa-users"></i>
+                        <span>250+ Siswa</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-award"></i>
+                        <span>10+ Prestasi</span>
+                    </div>
+                    <div class="stat">
+                        <i class="fas fa-clock"></i>
+                        <span>08:00 - 13:00</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card">
+                    <i class="fas fa-child-reaching"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Form Section -->
+        <section class="form-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2><i class="fas fa-clipboard-list"></i> Form Pendaftaran</h2>
+                    <p>Isi data dengan lengkap dan benar</p>
+                </div>
+                
+                <div class="form-wrapper">
+                    <form id="daftarForm" class="daftar-form">
+                        <!-- Step 1: Data Anak -->
+                        <div class="form-step active" data-step="1">
+                            <h3><i class="fas fa-child"></i> Data Calon Siswa</h3>
+                            <div class="input-group">
+                                <input type="text" id="namaAnak" placeholder="Nama Lengkap Anak" required>
+                                <label><i class="fas fa-user"></i></label>
+                            </div>
+                            <div class="input-group">
+                                <input type="date" id="tglLahir" required>
+                                <label><i class="fas fa-calendar"></i></label>
+                            </div>
+                            <div class="input-group">
+                                <select id="jenisKelamin" required>
+                                    <option value="">Jenis Kelamin</option>
+                                    <option value="Laki-laki">Laki-laki</option>
+                                    <option value="Perempuan">Perempuan</option>
+                                </select>
+                                <label><i class="fas fa-venus-mars"></i></label>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Data Orang Tua -->
+                        <div class="form-step" data-step="2">
+                            <h3><i class="fas fa-users"></i> Data Orang Tua/Wali</h3>
+                            <div class="input-group">
+                                <input type="text" id="namaAyah" placeholder="Nama Ayah" required>
+                                <label><i class="fas fa-user-tie"></i></label>
+                            </div>
+                            <div class="input-group">
+                                <input type="text" id="namaIbu" placeholder="Nama Ibu" required>
+                                <label><i class="fas fa-user-friends"></i></label>
+                            </div>
+                            <div class="input-group">
+                                <input type="tel" id="noHp" placeholder="No. WhatsApp Orang Tua" required>
+                                <label><i class="fab fa-whatsapp"></i></label>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Alamat & Info -->
+                        <div class="form-step" data-step="3">
+                            <h3><i class="fas fa-map-marker-alt"></i> Alamat & Informasi</h3>
+                            <div class="input-group full">
+                                <input type="text" id="alamat" placeholder="Alamat Lengkap" required>
+                                <label><i class="fas fa-home"></i></label>
+                            </div>
+                            <div class="input-row">
+                                <div class="input-group">
+                                    <input type="text" id="asalTK" placeholder="Asal TK/PAUD" required>
+                                    <label><i class="fas fa-school"></i></label>
+                                </div>
+                                <div class="input-group">
+                                    <input type="text" id="nisn" placeholder="NISN (Opsional)">
+                                    <label><i class="fas fa-id-card"></i></label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Form Navigation -->
+                        <div class="form-nav">
+                            <button type="button" class="btn-prev" id="prevBtn">
+                                <i class="fas fa-arrow-left"></i> Sebelumnya
+                            </button>
+                            <button type="button" class="btn-next" id="nextBtn">
+                                Selanjutnya <i class="fas fa-arrow-right"></i>
+                            </button>
+                            <button type="submit" class="btn-submit" id="submitBtn" style="display:none;">
+                                <i class="fas fa-paper-plane"></i> Kirim Pendaftaran
+                            </button>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Success Modal -->
+        <div id="successModal" class="modal hidden">
+            <div class="modal-content">
+                <div class="success-icon">
+                    <i class="fas fa-check-circle"></i>
+                </div>
+                <h3>Pendaftaran Berhasil!</h3>
+                <p id="successText">Terima kasih telah mendaftar. Tim kami akan menghubungi Anda melalui WhatsApp dalam 24 jam.</p>
+                <div class="modal-actions">
+                    <button class="btn-secondary" onclick="printData()">Cetak Data</button>
+                    <button class="btn-primary" onclick="resetForm()">Daftar Lagi</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <i class="fas fa-graduation-cap"></i>
+                    <h3>SDN Inpres Nggeru</h3>
+                </div>
+                <div class="footer-info">
+                    <p><i class="fas fa-phone"></i> 0853-3909-7686</p>
+                    <p><i class="fas fa-envelope"></i> sdninpresnggeru1231@gmail.com</p>
+                    <p><i class="fas fa-map-marker-alt"></i> jln lintas Soromandi Dusun Nggeru Desa Rada Kecamatan Bolo</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SD Inpres Nggeru. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
